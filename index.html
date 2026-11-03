@@ -4,89 +4,100 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="dark" />
-  <meta name="theme-color" content="#0c1111" />
-  <meta name="description" content="Jinn is a desktop workspace for working with AI agents, tools and goals. Explore the macOS beta, product previews, and published builds." />
+  <meta name="theme-color" content="#121818" />
+  <meta name="description" content="Jinn is a desktop AI workspace for conversations, tasks, tools and agents. See the interface and available beta builds." />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Jinn — Work beyond the prompt" />
-  <meta property="og:description" content="A home for your goals, agents and the work that follows." />
-  <title>Jinn — Work beyond the prompt</title>
+  <meta property="og:title" content="Jinn — AI desktop workspace" />
+  <meta property="og:description" content="A desktop workspace for AI agents, tools and ongoing work." />
+  <title>Jinn — AI desktop workspace</title>
   <link rel="canonical" href="https://jindequan.github.io/Jinn-releases/" />
+  <link rel="icon" type="image/webp" href="./assets/owl.webp" />
+  <link rel="apple-touch-icon" href="./assets/owl.webp" />
   <link rel="stylesheet" href="./styles.css" />
   <script src="./site.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main" data-en="Skip to content" data-zh="跳转到正文">Skip to content</a>
-  <div class="backdrop" aria-hidden="true"></div>
-  <header class="topbar">
-    <a class="brand" href="./" aria-label="Jinn home">
-      <span class="brand-mark" aria-hidden="true"><span>J</span></span>
-      <span class="brand-name">jinn<span class="brand-dot">.</span></span>
-    </a>
-    <nav class="nav" aria-label="Primary navigation">
-      <a href="#approach" data-en="Approach" data-zh="理念">Approach</a>
-      <a href="#experience" data-en="Inside Jinn" data-zh="产品界面">Inside Jinn</a>
-      <a href="#download" data-en="Get the beta" data-zh="获取 Beta">Get the beta</a>
-    </nav>
-    <div class="header-actions">
-      <button class="language-toggle" type="button" id="lang-toggle" aria-label="Switch language">中文</button>
-      <a class="header-download" href="#download"><span data-en="Download" data-zh="下载">Download</span><span aria-hidden="true">↗</span></a>
+  <a class="skip-link" href="#main" data-en="Skip to content" data-zh="跳到正文">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./" aria-label="Jinn home">
+        <img src="./assets/owl.webp" width="42" height="42" alt="" />
+        <strong>Jinn</strong>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#approach" data-en="About" data-zh="介绍">About</a>
+        <a href="#experience" data-en="Screenshots" data-zh="界面">Screenshots</a>
+        <a href="#download" data-en="Downloads" data-zh="下载">Downloads</a>
+      </nav>
+      <div class="header-actions">
+        <button id="lang-toggle" class="language-toggle" type="button" aria-label="切换至中文">中文</button>
+        <a class="header-cta" href="#download" data-en="Get Jinn" data-zh="获取 Jinn">Get Jinn</a>
+      </div>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero section-shell" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <div class="status-row"><span class="pulse" aria-hidden="true"></span><span data-en="An independent desktop AI workspace" data-zh="独立桌面 AI 工作台">An independent desktop AI workspace</span><span class="status-separator">/</span><span data-en="BETA" data-zh="测试版">BETA</span></div>
-        <h1 id="hero-title"><span data-en="Work beyond" data-zh="不止于对话">Work beyond</span><br /><em data-en="the prompt." data-zh="让目标发生。">the prompt.</em></h1>
-        <p class="hero-description" data-en="Bring goals, conversations, agents, and real work into one place. Less choreography. More momentum. A desktop home for the work you want to move forward." data-zh="把目标、对话、Agent 与真实工作放在同一个空间。不必围着工具打转，让每一次行动都朝着结果推进。">Bring goals, conversations, agents, and real work into one place. Less choreography. More momentum. A desktop home for the work you want to move forward.</p>
-        <div class="hero-buttons">
-          <a class="button-primary" href="#download"><span data-en="Explore the beta" data-zh="体验 Beta">Explore the beta</span><span aria-hidden="true">↗</span></a>
-          <a class="button-text" href="#experience"><span data-en="See the workspace" data-zh="查看真实界面">See the workspace</span><span aria-hidden="true">↓</span></a>
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="eyebrow" data-en="DESKTOP APP / BETA" data-zh="桌面应用 / 测试版">DESKTOP APP / BETA</p>
+        <h1 id="hero-title" data-en="A workspace for AI agents." data-zh="让 AI 参与工作。">A workspace for AI agents.</h1>
+        <p class="hero-description" data-en="Jinn brings conversations, tasks, tools and agents into one desktop app. Give it a goal, follow the work, and pick up where you left off." data-zh="Jinn 是一款桌面 AI 工作台。把对话、任务、工具和 Agent 放在一起。交代目标，查看进展，需要时随时接手。">Jinn brings conversations, tasks, tools and agents into one desktop app. Give it a goal, follow the work, and pick up where you left off.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#experience" data-en="See the interface" data-zh="查看界面">See the interface</a>
+          <a class="secondary-button" href="#download" data-en="Available builds" data-zh="查看安装包">Available builds</a>
         </div>
-        <div class="hero-footnote"><span class="tiny-rule"></span><span data-en="Local-first direction · macOS Apple Silicon · In active development" data-zh="本地优先方向 · macOS Apple Silicon · 持续开发中">Local-first direction · macOS Apple Silicon · In active development</span></div>
+        <p class="availability" data-en="macOS Apple Silicon · Beta in development" data-zh="macOS Apple Silicon · Beta 持续开发中">macOS Apple Silicon · Beta in development</p>
       </div>
-      <div class="hero-visual">
-        <div class="window-glow" aria-hidden="true"></div>
-        <div class="visual-note visual-note-top"><span class="tiny-ring" aria-hidden="true"></span><span data-en="YOUR WORK, IN ONE PLACE" data-zh="让工作回到一个地方">YOUR WORK, IN ONE PLACE</span></div>
-        <figure class="app-window main-preview">
-          <div class="window-chrome" aria-hidden="true"><span class="traffic"><i></i><i></i><i></i></span><span class="window-label">JINN / WORKSPACE</span><span class="window-symbol">⌘</span></div>
-          <img src="./assets/jinn-conversation.webp" width="1280" height="900" alt="Real Jinn desktop beta screenshot showing its chat workspace and agent response" data-alt-en="Real Jinn desktop beta screenshot showing its chat workspace and agent response" data-alt-zh="Jinn 桌面测试版的真实界面截图：对话工作区与 Agent 回复" fetchpriority="high" />
+      <figure class="hero-image">
+        <img src="./assets/jinn-conversation.webp" width="1280" height="900" fetchpriority="high" alt="Jinn desktop app conversation page captured in a test build" data-alt-en="Jinn desktop app conversation page captured in a test build" data-alt-zh="Jinn 桌面应用测试构建中的对话界面" />
+      </figure>
+    </section>
+
+    <section class="about shell" id="approach" aria-labelledby="approach-title">
+      <div class="section-heading">
+        <span class="section-label" data-en="ABOUT JINN" data-zh="关于 Jinn">ABOUT JINN</span>
+        <h2 id="approach-title" data-en="One place for the work." data-zh="工作集中在一个地方。">One place for the work.</h2>
+        <p data-en="Jinn is designed to give AI agents access to the tools they need, without hiding the work from you." data-zh="Jinn 为 Agent 提供可调用的工具与能力，也让你看得见任务执行的过程。">Jinn is designed to give AI agents access to the tools they need, without hiding the work from you.</p>
+      </div>
+      <div class="capabilities">
+        <article><h3 data-en="Work with tasks" data-zh="从任务开始">Work with tasks</h3><p data-en="Keep conversations, tasks and execution records together." data-zh="对话、任务和执行记录放在一起。">Keep conversations, tasks and execution records together.</p></article>
+        <article><h3 data-en="Use the right tools" data-zh="按需使用能力">Use the right tools</h3><p data-en="Combine tools, skills and agents for different kinds of work." data-zh="根据实际需求组合工具、Skill 和 Agent。">Combine tools, skills and agents for different kinds of work.</p></article>
+        <article><h3 data-en="Stay informed" data-zh="随时查看进展">Stay informed</h3><p data-en="See what has run, what needs attention and what comes next." data-zh="了解任务执行到哪里，遇到什么问题，下一步做什么。">See what has run, what needs attention and what comes next.</p></article>
+      </div>
+    </section>
+
+    <section class="experience shell" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading">
+        <span class="section-label" data-en="THE APP" data-zh="产品界面">THE APP</span>
+        <h2 id="experience-title" data-en="Inside Jinn" data-zh="Jinn 的界面">Inside Jinn</h2>
+        <p data-en="Screenshots from actual development builds. Some content is test data; the beta interface is still changing." data-zh="真实开发版本截图，部分内容为测试数据。Beta 期间界面仍在调整。">Screenshots from actual development builds. Some content is test data; the beta interface is still changing.</p>
+      </div>
+      <div class="screenshots">
+        <figure>
+          <img src="./assets/jinn-agents.webp" width="1280" height="720" alt="Agent partners and roles in Jinn" data-alt-en="Agent partners and roles in Jinn" data-alt-zh="Jinn 工作伙伴与 Agent 角色页面" loading="lazy" />
+          <figcaption data-en="Agents and roles" data-zh="Agent 与工作伙伴">Agents and roles</figcaption>
         </figure>
-        <div class="floating-stamp"><span class="stamp-icon">✳</span><span data-en="One workspace." data-zh="一个工作空间。">One workspace.</span><strong data-en="Many possibilities." data-zh="更多可能。">Many possibilities.</strong></div>
+        <figure>
+          <img src="./assets/jinn-plan.webp" width="1280" height="720" alt="Task plan in Jinn desktop app" data-alt-en="Task plan in Jinn desktop app" data-alt-zh="Jinn 桌面应用任务计划页面" loading="lazy" />
+          <figcaption data-en="Tasks and plans" data-zh="任务与计划">Tasks and plans</figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="manifesto section-shell" id="approach" aria-labelledby="manifesto-title">
-      <div class="section-intro"><span class="section-index">01 / PHILOSOPHY</span><h2 id="manifesto-title"><span data-en="Not another chat window." data-zh="不是另一个聊天窗口。">Not another chat window.</span><br /><span class="muted-title" data-en="A place to get things done." data-zh="而是把事情做成的地方。">A place to get things done.</span></h2></div>
-      <p class="manifesto-lead" data-en="Jinn is designed around a simple idea: the goal belongs to you. The system should make its capabilities easy for an agent to find, compose and use — while keeping the work understandable to you." data-zh="Jinn 的出发点很简单：目标属于你。系统应该让 Agent 轻松发现、组合与使用各种能力，同时让你清楚地看到工作如何推进。">Jinn is designed around a simple idea: the goal belongs to you. The system should make its capabilities easy for an agent to find, compose and use — while keeping the work understandable to you.</p>
-      <div class="feature-grid">
-        <article class="feature"><span class="feature-symbol">↗</span><span class="feature-no">01</span><h3 data-en="Start with intent" data-zh="从目标出发">Start with intent</h3><p data-en="Describe the outcome you want. Let the working system coordinate the next steps instead of making you assemble every step yourself." data-zh="描述想要的结果，而不是手动编排每一个步骤。让工作系统围绕目标组织下一步。">Describe the outcome you want. Let the working system coordinate the next steps instead of making you assemble every step yourself.</p></article>
-        <article class="feature"><span class="feature-symbol">✳</span><span class="feature-no">02</span><h3 data-en="Compose capabilities" data-zh="自由组合能力">Compose capabilities</h3><p data-en="Tools, skills, plugins and specialized agents should be independently useful — and work together when the task calls for them." data-zh="工具、Skill、插件与专业 Agent 应该各自独立好用，并在真正需要时自然协作。">Tools, skills, plugins and specialized agents should be independently useful — and work together when the task calls for them.</p></article>
-        <article class="feature"><span class="feature-symbol">⌁</span><span class="feature-no">03</span><h3 data-en="Keep the thread" data-zh="工作有迹可循">Keep the thread</h3><p data-en="Conversations, decisions, execution and outputs share context. See what happened, what needs attention and what can continue." data-zh="对话、决策、执行与产出有共同上下文。能看到做过什么、哪里需要介入、下一步如何继续。">Conversations, decisions, execution and outputs share context. See what happened, what needs attention and what can continue.</p></article>
-      </div>
-    </section>
-
-    <section class="experience section-shell" id="experience" aria-labelledby="experience-title">
-      <div class="experience-heading"><div><span class="section-index">02 / THE WORKSPACE</span><h2 id="experience-title"><span data-en="A closer look" data-zh="看看 Jinn 内部">A closer look</span><span class="period">.</span></h2></div><p data-en="Actual desktop UI captures from development and test builds. The interface is evolving with the beta." data-zh="下列图片来自实际桌面程序的开发与测试构建。Beta 期间界面仍会持续变化。">Actual desktop UI captures from development and test builds. The interface is evolving with the beta.</p></div>
-      <div class="showcase-grid">
-        <figure class="showcase-card showcase-large"><img src="./assets/jinn-agents.webp" width="1280" height="720" alt="Jinn agent partners configuration screen from a development build" data-alt-en="Jinn agent partners configuration screen from a development build" data-alt-zh="Jinn 开发版工作伙伴与 Agent 配置页面" loading="lazy" /><figcaption><span class="showcase-label">01 / AGENTS</span><strong data-en="Work with specialists." data-zh="让专业 Agent 参与工作。">Work with specialists.</strong><span data-en="Roles and agents, coordinated in one environment." data-zh="不同角色与 Agent，在同一环境中协作。">Roles and agents, coordinated in one environment.</span></figcaption></figure>
-        <figure class="showcase-card"><img src="./assets/jinn-plan.webp" width="1280" height="720" alt="Jinn planned tasks interface from a development test capture" data-alt-en="Jinn planned tasks interface from a development test capture" data-alt-zh="Jinn 开发测试中的任务与计划界面" loading="lazy" /><figcaption><span class="showcase-label">02 / MOMENTUM</span><strong data-en="See what comes next." data-zh="知道下一步做什么。">See what comes next.</strong><span data-en="Plans, tasks and work in motion." data-zh="计划、任务与工作进展。">Plans, tasks and work in motion.</span></figcaption></figure>
-      </div>
-      <p class="capture-note" data-en="Preview images show test data and development states, not a demonstration of completed autonomous work." data-zh="预览图包含测试数据及开发状态，不代表其中展示的自主工作已实际完成。">Preview images show test data and development states, not a demonstration of completed autonomous work.</p>
-    </section>
-
-    <section class="download section-shell" id="download" aria-labelledby="download-title">
-      <div class="download-orbit" aria-hidden="true"></div>
-      <div class="download-content">
-        <span class="section-index">03 / EARLY ACCESS</span>
-        <div class="download-heading-row"><h2 id="download-title"><span data-en="Make room for" data-zh="给更好的工作方式">Make room for</span><br /><em data-en="what's next." data-zh="留一个位置。">what's next.</em></h2><div class="download-state"><span class="pulse"></span><span data-en="Beta · macOS first" data-zh="Beta · 优先 macOS">Beta · macOS first</span></div></div>
-        <p class="download-copy" data-en="Jinn is actively changing. Explore the public release archive to inspect available installers and release notes. A newer beta package will appear there after it passes release checks." data-zh="Jinn 正在持续开发。你可以访问公开发布页查看已有安装包和更新说明。新 Beta 包会在完成发布验收后出现在那里。">Jinn is actively changing. Explore the public release archive to inspect available installers and release notes. A newer beta package will appear there after it passes release checks.</p>
-        <div class="download-actions"><a class="button-primary light-button" href="https://github.com/Jindequan/Jinn-releases/releases" target="_blank" rel="noopener noreferrer"><span data-en="View published builds" data-zh="查看公开安装包">View published builds</span><span aria-hidden="true">↗</span></a><a class="button-text" href="https://github.com/Jindequan/Jinn-releases/releases/tag/v0.1.0" target="_blank" rel="noopener noreferrer"><span data-en="Earlier v0.1.0 archive" data-zh="早期 v0.1.0 归档">Earlier v0.1.0 archive</span><span aria-hidden="true">↗</span></a></div>
-        <p class="release-warning" data-en="Please check the build date and platform before installing: earlier published packages may not match the current in-development app." data-zh="安装前请核对构建日期和系统平台：早期发布的安装包可能与当前开发中的 Jinn 不一致。">Please check the build date and platform before installing: earlier published packages may not match the current in-development app.</p>
+    <section class="download shell" id="download" aria-labelledby="download-title">
+      <div class="download-copy">
+        <span class="section-label" data-en="BETA DOWNLOADS" data-zh="Beta 下载">BETA DOWNLOADS</span>
+        <h2 id="download-title" data-en="Download Jinn" data-zh="下载 Jinn">Download Jinn</h2>
+        <p data-en="Installers and release notes are available on GitHub. The earlier v0.1.0 builds are archived there; a newer beta is not yet published." data-zh="安装包和版本说明放在 GitHub Releases。当前公开的是早期 v0.1.0 版本，新 Beta 安装包尚未发布。">Installers and release notes are available on GitHub. The earlier v0.1.0 builds are archived there; a newer beta is not yet published.</p>
+        <a class="primary-button" href="https://github.com/Jindequan/Jinn-releases/releases" target="_blank" rel="noopener noreferrer" data-en="View releases" data-zh="查看版本与下载">View releases</a>
       </div>
     </section>
   </main>
 
-  <footer class="footer section-shell"><a class="footer-brand" href="./">jinn<span>.</span></a><span data-en="Independent software, deliberately made." data-zh="独立软件，认真打磨。">Independent software, deliberately made.</span><div class="footer-links"><a href="https://jinnstudio.app/" target="_blank" rel="noopener noreferrer">Jinn Studio ↗</a><a href="https://github.com/Jindequan/Jinn-releases/releases" target="_blank" rel="noopener noreferrer"><span data-en="Releases" data-zh="版本发布">Releases</span> ↗</a></div></footer>
+  <footer class="site-footer shell">
+    <a class="footer-brand" href="./"><img src="./assets/owl.webp" width="27" height="27" alt="" />Jinn</a>
+    <span data-en="Desktop AI workspace, in development." data-zh="持续开发中的桌面 AI 工作台。">Desktop AI workspace, in development.</span>
+    <a href="https://jinnstudio.app/" target="_blank" rel="noopener noreferrer">Jinn Studio</a>
+  </footer>
 </body>
 </html>
