@@ -6,7 +6,7 @@
   <meta name="color-scheme" content="dark" />
   <meta name="theme-color" content="#08090a" />
   <title>Privacy Policy — Jinn</title>
-  <meta name="description" content="Privacy Policy for Jinn, a local-first desktop AI workspace for macOS. Learn how Jinn accesses, stores, and protects Gmail data." />
+  <meta name="description" content="Privacy Policy for Jinn, a local-first desktop AI workspace for macOS. Learn what Jinn collects, how Gmail data is used, where data is stored, and how to delete or revoke it." />
   <link rel="canonical" href="https://jinn.jindequan.top/privacy.html" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Jinn" />
@@ -43,38 +43,59 @@
       <div class="shell">
         <p class="eyebrow">Legal · Jinn for macOS</p>
         <h1>Privacy Policy</h1>
-        <p class="legal-meta">Effective date: December 9, 2026 · Applies to the Jinn desktop application for macOS and this website.</p>
+        <p class="legal-meta">Effective date: December 9, 2026 · Last updated: December 9, 2026 · Applies to the Jinn desktop application for macOS and the Jinn website at <a href="https://jinn.jindequan.top/">jinn.jindequan.top</a>.</p>
       </div>
     </section>
 
     <div class="legal-layout shell">
       <nav class="legal-toc" aria-label="On this page">
         <h2>On this page</h2>
-        <a href="#app-identity">App identity and contact</a>
-        <a href="#google-data">Google user data we access</a>
-        <a href="#local-first">Local-first storage</a>
-        <a href="#sharing">No sale or AI training</a>
+        <a href="#who-we-are">Who we are</a>
+        <a href="#summary">Summary</a>
+        <a href="#information-we-collect">Information we collect</a>
+        <a href="#google-data">Google user data</a>
+        <a href="#how-we-use">How we use information</a>
+        <a href="#legal-bases">Legal bases</a>
+        <a href="#sharing">How we share information</a>
         <a href="#limited-use">Google API Limited Use</a>
-        <a href="#revocation">Revocation and deletion</a>
+        <a href="#storage-retention">Storage and retention</a>
         <a href="#security">Security</a>
+        <a href="#rights">Your choices and rights</a>
+        <a href="#cookies">Cookies and similar technologies</a>
+        <a href="#transfers">International transfers</a>
         <a href="#children">Children's privacy</a>
         <a href="#changes">Changes to this policy</a>
         <a href="#contact">Contact</a>
       </nav>
 
       <article class="legal-body">
-        <p>This Privacy Policy explains how Jinn (“Jinn”, “we”, “us”) handles information when you use the Jinn desktop application for macOS and the Jinn website at <a href="https://jinn.jindequan.top/">jinn.jindequan.top</a>. Jinn is a local-first application: the developer does not operate a server that receives your conversations, files, credentials, or Google user data.</p>
+        <p>This Privacy Policy explains how Jindequan (“Jinn”, “we”, “us”, “the developer”) collects, uses, stores, shares, retains, and deletes information in connection with the Jinn desktop application for macOS (“Jinn” or “the app”) and the Jinn website at <a href="https://jinn.jindequan.top/">https://jinn.jindequan.top/</a> (“the website”). It also explains the choices you have and how you can delete your data or revoke access.</p>
+        <p>Jinn is a local-first application. We do not operate a server that receives your conversations, files, credentials, or Google user data. The app runs on your Mac and stores its working data there. When you choose to use a third-party service — Google Gmail, an AI model provider, an MCP server, or an extension — the relevant data is sent to that service at your direction, as described below.</p>
 
-        <h2 id="app-identity">1. App identity and contact</h2>
-        <p>Jinn is a desktop AI workspace for macOS, developed and published by Jindequan (“the developer”). This policy applies to the Jinn desktop application distributed through GitHub Releases and to this website. It does not apply to third-party services you connect to Jinn, including Google and the AI model providers you configure; those services have their own privacy policies.</p>
+        <h2 id="who-we-are">1. Who we are</h2>
         <ul>
           <li><strong>Application:</strong> Jinn for macOS (Apple Silicon).</li>
-          <li><strong>Developer:</strong> Jindequan.</li>
+          <li><strong>Developer and data controller:</strong> Jindequan.</li>
           <li><strong>Contact:</strong> <a href="mailto:jindeq52@gmail.com">jindeq52@gmail.com</a>.</li>
+          <li><strong>Website:</strong> <a href="https://jinn.jindequan.top/">https://jinn.jindequan.top/</a>.</li>
           <li><strong>Google affiliation:</strong> Jinn is an independent application and is not affiliated with Google LLC. Gmail is a trademark of Google LLC.</li>
         </ul>
+        <p>This policy applies to the Jinn desktop application distributed through GitHub Releases, the Jinn website, and any support communication you have with us. It does not apply to third-party services you connect to Jinn, including Google, the AI model providers you configure, MCP servers, or extensions. Those services have their own privacy policies and terms, and you should review them before connecting an account or sending data to them.</p>
 
-        <h2 id="google-data">2. Google user data we access (Gmail API)</h2>
+        <h2 id="summary">2. Summary</h2>
+        <ul>
+          <li><strong>We do not sell your data.</strong> We do not sell, rent, or trade your personal information or Google user data.</li>
+          <li><strong>We do not use Google user data for advertising or AI training.</strong> Gmail data is used only to perform the tasks you ask Jinn to do.</li>
+          <li><strong>Google data is accessed only with your permission.</strong> Jinn asks for Gmail scopes through Google's OAuth screen and accesses only the account you connect.</li>
+          <li><strong>Your data stays on your Mac.</strong> Conversations, files, credentials, and synced mail copies are stored locally. We do not operate a server that receives them.</li>
+          <li><strong>You stay in control.</strong> You can disconnect Gmail, revoke access at Google, delete local data, and uninstall the app at any time.</li>
+          <li><strong>Limited Use.</strong> Jinn's use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.</li>
+        </ul>
+
+        <h2 id="information-we-collect">3. Information we collect and process</h2>
+        <p>The information Jinn processes falls into the categories below. Most of it is created or stored locally on your Mac and is not sent to the developer.</p>
+
+        <h3>3.1 Google user data (Gmail API)</h3>
         <p>Jinn accesses Google user data only after you explicitly connect a Google account and grant consent on Google's OAuth screen. Jinn requests the following Gmail API scopes:</p>
         <table>
           <thead>
@@ -102,51 +123,125 @@
             </tr>
           </tbody>
         </table>
-        <p>Depending on the task you start, the Google user data Jinn processes may include message content, subject lines, sender and recipient addresses, timestamps, labels, thread structure, and attachments. Jinn uses this data only to perform the actions you initiate — for example, searching your mailbox, summarizing a thread, preparing a draft, or sending a reply you approved. Jinn does not use Google user data for advertising, profiling, or any purpose unrelated to the task you requested.</p>
-        <p>Jinn requests access only to the Gmail account you connect. You may connect more than one account; each connection is separate and can be disconnected independently.</p>
+        <p>Depending on the task you start, the Google user data Jinn processes may include message content, subject lines, sender and recipient addresses, timestamps, labels, thread structure, and attachments. Jinn uses this data only to perform the actions you initiate — for example, searching your mailbox, summarizing a thread, preparing a draft, sending a reply you approved, or organizing messages. Jinn does not use Google user data for advertising, profiling, or any purpose unrelated to the task you requested.</p>
+        <p>Jinn requests access only to the Gmail account you connect. You may connect more than one account; each connection is separate and can be disconnected independently. You can revoke access at any time as described in Section 9.</p>
 
-        <h2 id="local-first">3. Local-first storage and zero server upload</h2>
-        <p>Jinn is local-first. Your Google OAuth tokens and the copies of Gmail data that Jinn stores are kept on your Mac.</p>
+        <h3>3.2 Information you create in Jinn</h3>
+        <p>When you use Jinn, the app stores the content you create or bring into it, including conversations and messages, tasks and their results, goals and rhythms, inbox items, notes, memory entries, skills, workspace files, attachments, and run history. This content is stored in the app's local storage and in the workspace directories you choose. It is not uploaded to a developer-operated server.</p>
+
+        <h3>3.3 Configuration and credentials</h3>
+        <p>Jinn stores the configuration needed to run the features you choose: model provider names, endpoints, selected models, API keys, OAuth tokens, browser identities and sessions, and extension settings. API keys and OAuth tokens are stored in an encrypted credential vault protected by the macOS Keychain. They are not written to plain-text configuration files. The app may keep non-secret configuration, such as a provider name or a selected model, in local configuration files.</p>
+
+        <h3>3.4 Website and technical information</h3>
+        <p>The Jinn website is a static site hosted by GitHub Pages and Vercel. When you visit the website, those hosting providers may process standard technical information such as your IP address, browser user agent, requested URL, and timestamps in server logs, as necessary to deliver the site and protect it against abuse. We do not operate an analytics service, and the website does not use advertising cookies or third-party analytics. The website stores your language preference in your browser's local storage. If you email us, we receive your email address and the contents of your message so we can respond.</p>
+
+        <h3>3.5 Diagnostics and run records</h3>
+        <p>Jinn keeps local records of runs, tool calls, errors, token usage, and outward actions so you can see what happened and verify results. By default, these records are stored locally on your Mac and are not uploaded to the developer. Jinn does not send automatic crash reports to the developer. If you export a backup or share a log with us for support, you choose what to export and where to send it.</p>
+
+        <h2 id="google-data">4. Google user data: collection, use, storage, sharing, retention, and deletion</h2>
+        <p>This section summarizes how the categories in Section 3 apply to Google user data. It is provided to make the Google-specific handling easy to review.</p>
         <ul>
-          <li><strong>Credentials:</strong> OAuth tokens are stored in an encrypted credential vault protected by the macOS Keychain. They are not written to plain-text configuration files.</li>
-          <li><strong>Mail and app data:</strong> Mail that Jinn syncs, conversation history, task state, and attachments are stored in local application storage under your user account.</li>
-          <li><strong>No developer server:</strong> Gmail API requests are made directly from your Mac to Google over HTTPS. The developer does not operate a backend service for Jinn and does not upload, store, or sync your Google user data to any developer-controlled server.</li>
-          <li><strong>AI processing:</strong> When you ask Jinn to use an AI model, only the content needed for that request is sent to the model provider you configured. The request is made on your behalf and at your direction. Jinn does not operate an AI proxy that retains your Gmail data.</li>
-          <li><strong>Extensions:</strong> If you install a third-party extension or MCP server, that component may contact its own service. Review its privacy policy before connecting accounts.</li>
+          <li><strong>Collection:</strong> only after you connect a Google account and grant the scopes listed in Section 3.1. Jinn does not collect Gmail data in the background before you connect an account.</li>
+          <li><strong>Use:</strong> only to perform the tasks you initiate in Jinn. Jinn does not use Gmail data for advertising, profiling, or model training.</li>
+          <li><strong>Storage:</strong> OAuth tokens and synced mail copies are stored locally on your Mac. Tokens are held in a Keychain-backed encrypted vault. We do not store Google user data on a developer-operated server.</li>
+          <li><strong>Sharing:</strong> we do not sell or share Google user data with third parties for advertising, analytics, or any other purpose. When you ask Jinn to use an AI model, only the content needed for that request is sent to the model provider you configured, at your direction. If you install a third-party extension or MCP server, that component may contact its own service; review its policy before connecting accounts.</li>
+          <li><strong>Retention:</strong> local copies remain until you delete them or remove the app's local data. OAuth tokens remain until you disconnect the account or revoke access at Google.</li>
+          <li><strong>Deletion:</strong> you can delete local data in Jinn's data settings or by removing the app's local data folders after quitting the app. You can revoke Jinn's access at Google, and you can delete messages from your Google account using Google's own controls. Deleting local copies does not delete the messages from your Google account.</li>
         </ul>
 
-        <h2 id="sharing">4. No sale, no third-party sharing, and no AI model training</h2>
-        <p>We do not sell, rent, trade, or share your Google user data with third parties for advertising, marketing, analytics, or any other purpose. We do not use your Gmail data to train, fine-tune, or improve any general or third-party AI model. The developer does not receive your Gmail data.</p>
-        <p>If you configure an external AI model provider, the content needed for a request is transmitted to that provider at your direction. You choose the provider and should review its terms and privacy policy. Jinn does not send your Google user data to any model provider for training; it sends only the content needed for a request you initiated.</p>
-        <p>Other than the user-directed transmissions described above, Jinn does not disclose Google user data to third parties.</p>
+        <h2 id="how-we-use">5. How we use information</h2>
+        <p>We use the information described above to:</p>
+        <ul>
+          <li>provide the app's features, including conversations, tasks, goals, rhythms, inbox, memory, skills, and extensions;</li>
+          <li>authenticate your Google account and model providers, and refresh access tokens when needed;</li>
+          <li>perform the actions you request, including searching and summarizing mail, preparing drafts, and sending messages you approve;</li>
+          <li>show run history, approvals, audit records, and results so you can verify what happened;</li>
+          <li>maintain the security and reliability of the app and website, prevent abuse, and diagnose problems;</li>
+          <li>respond to your support requests and communicate with you about the app;</li>
+          <li>comply with applicable legal obligations.</li>
+        </ul>
+        <p>We do not use Google user data for advertising, profiling, sale, or training general or third-party AI models. We do not use your content to train models ourselves. When you ask Jinn to use an AI model, the content needed for that request is sent to the model provider you configured, for that request, at your direction. That provider's terms and privacy policy apply to its processing.</p>
 
-        <h2 id="limited-use">5. Google API Limited Use Disclosure</h2>
+        <h2 id="legal-bases">6. Legal bases for processing (EEA and UK)</h2>
+        <p>If you are in the European Economic Area or the United Kingdom, we rely on the following legal bases:</p>
+        <ul>
+          <li><strong>Consent:</strong> for connecting Google and granting Gmail scopes, for configuring model providers, and for any optional communication. You can withdraw consent at any time.</li>
+          <li><strong>Contract:</strong> to provide the app and the features you request.</li>
+          <li><strong>Legitimate interests:</strong> to maintain security, prevent abuse, diagnose problems, and respond to support requests, balanced against your rights.</li>
+          <li><strong>Legal obligation:</strong> where we must process information to comply with applicable law.</li>
+        </ul>
+
+        <h2 id="sharing">7. How we share information</h2>
+        <p>We do not sell, rent, or trade your personal information or Google user data. We share information only in the limited circumstances below:</p>
+        <ul>
+          <li><strong>At your direction:</strong> when you ask Jinn to use Google Gmail, an AI model provider, an MCP server, or another extension, the relevant data is sent to that service so it can perform the request. You choose which services to configure.</li>
+          <li><strong>Hosting providers:</strong> GitHub Pages and Vercel host the website and may process standard server logs as described in Section 3.4.</li>
+          <li><strong>Legal requirements:</strong> we may disclose information if required by law, regulation, legal process, or a valid government request, or if necessary to protect the rights, safety, or security of users, the developer, or the public.</li>
+          <li><strong>Business transfers:</strong> if the app or the developer's business is merged, acquired, or transferred, information may be transferred as part of that transaction, subject to this policy and applicable law. Because the developer does not hold Google user data on a server, this would primarily affect website or support information.</li>
+          <li><strong>With your consent:</strong> we may share information for other purposes when you explicitly agree.</li>
+        </ul>
+        <p>Other than the user-directed transmissions and the limited circumstances above, Jinn does not disclose Google user data to third parties.</p>
+
+        <h2 id="limited-use">8. Google API Limited Use Disclosure</h2>
         <p>The following disclosure applies to Jinn's use of information received from Google APIs:</p>
         <div class="legal-callout">
           <p>Jinn's use and transfer to any other app of information received from Google APIs will adhere to the Google API Services User Data Policy, including the Limited Use requirements.</p>
         </div>
         <p>Read the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
+        <p>Jinn's use of Google user data is limited to providing the user-facing features described in this policy. Jinn does not use Google user data to serve advertisements, does not sell it, and does not use it to train general or third-party AI models. The developer does not receive your Google user data and does not review it.</p>
 
-        <h2 id="revocation">6. Data retention, revocation, and deletion</h2>
-        <p>You can revoke Jinn's access at any time:</p>
+        <h2 id="storage-retention">9. Storage, retention, and deletion</h2>
+        <h3>9.1 Where data is stored</h3>
+        <p>Jinn stores its data locally on your Mac, including under your user's application support directory (for example, <code>~/Library/Application Support/@jinn/desktop</code>), the Jinn home directory (for example, <code>~/.jinn</code>), and any workspace directories you choose. OAuth tokens and API keys are stored in the Keychain-backed vault. Gmail API requests are made directly from your Mac to Google over HTTPS. We do not operate a backend service that stores your Google user data.</p>
+
+        <h3>9.2 Retention</h3>
         <ul>
-          <li><strong>Disconnect in Jinn:</strong> open <em>Settings → Plugins &amp; MCP</em> (or the Inbox source settings), choose Gmail, and disconnect the account. This removes the stored OAuth credentials for that account from Jinn's vault.</li>
-          <li><strong>Revoke at Google:</strong> visit <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">myaccount.google.com/permissions</a>, select Jinn, and remove access. This prevents Jinn from using the old token to access your Gmail account.</li>
-          <li><strong>Delete local data:</strong> synced copies of messages and other local app data remain on your Mac until you delete them. You can clear app data in Jinn's data settings, or, after quitting Jinn, remove the local application data folders <code>~/Library/Application Support/@jinn/desktop</code> and <code>~/.jinn</code>.</li>
+          <li><strong>Local app data:</strong> kept until you delete it, clear the app's data, or remove the app's local data folders.</li>
+          <li><strong>OAuth tokens:</strong> kept until you disconnect the account in Jinn or revoke access at Google.</li>
+          <li><strong>Synced mail copies:</strong> kept locally until you delete them or clear the app's data. Deleting a local copy does not delete the message from your Google account.</li>
+          <li><strong>Website server logs:</strong> retained by GitHub Pages and Vercel according to their own policies.</li>
+          <li><strong>Support email:</strong> kept for as long as needed to respond and resolve the request, then deleted or retained as required by law.</li>
         </ul>
-        <p>Deleting local data does not delete the messages from your Google account. Google may retain information according to its own policies. Removing the Jinn application without removing its local data folders may leave local data on your Mac.</p>
 
-        <h2 id="security">7. Security</h2>
-        <p>Jinn uses encryption at rest for credentials, macOS Keychain protection, and least-privilege OAuth scopes. No method of storage or transmission is completely secure. You are responsible for protecting your Mac account, disk, and backups. If you believe your credentials have been compromised, disconnect the account, revoke access at Google, and contact us.</p>
+        <h3>9.3 How to delete or revoke</h3>
+        <ul>
+          <li><strong>Disconnect in Jinn:</strong> open <em>Settings → Plugins &amp; MCP</em> (or the Inbox source settings), choose Gmail, and use the disconnect action. This removes the stored OAuth credentials for the connected account from Jinn's vault.</li>
+          <li><strong>Revoke at Google:</strong> visit <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">myaccount.google.com/permissions</a>, select Jinn, and remove access. This prevents Jinn from using the old token to access your Gmail account.</li>
+          <li><strong>Delete local data:</strong> use Jinn's data settings, or, after quitting Jinn, remove the local application data folders such as <code>~/Library/Application Support/@jinn/desktop</code> and <code>~/.jinn</code>. Removing the app without removing these folders may leave local data on your Mac.</li>
+          <li><strong>Delete messages from Google:</strong> use Gmail or your Google account controls. Jinn cannot delete data held by Google on your behalf.</li>
+        </ul>
 
-        <h2 id="children">8. Children's privacy</h2>
-        <p>Jinn is not directed to children under 13, and we do not knowingly collect personal information from children. If you believe a child has provided information to Jinn, contact us so we can address it.</p>
+        <h2 id="security">10. Security</h2>
+        <p>Jinn uses encryption at rest for credentials, macOS Keychain protection, least-privilege OAuth scopes, and HTTPS for network requests. The app asks for your approval before irreversible outward actions such as sending email. No method of storage or transmission is completely secure. You are responsible for protecting your Mac account, disk, and backups. If you believe your credentials have been compromised, disconnect the account in Jinn, revoke access at Google, and contact us.</p>
 
-        <h2 id="changes">9. Changes to this policy</h2>
-        <p>We may update this policy to reflect changes to Jinn or legal requirements. The updated policy will be posted on this page with a new effective date. If a change materially affects how Jinn handles Google user data, we will provide notice in the app or on this page before the change takes effect.</p>
+        <h2 id="rights">11. Your choices and rights</h2>
+        <p>Depending on where you live, you may have some or all of the following rights regarding your personal information:</p>
+        <ul>
+          <li><strong>Access:</strong> request a copy of the personal information we hold about you.</li>
+          <li><strong>Correction:</strong> request that inaccurate information be corrected.</li>
+          <li><strong>Deletion:</strong> request that your personal information be deleted.</li>
+          <li><strong>Portability:</strong> request a machine-readable copy of information you provided.</li>
+          <li><strong>Restriction or objection:</strong> request that we restrict or stop certain processing.</li>
+          <li><strong>Withdraw consent:</strong> withdraw consent for processing based on consent, such as Gmail access, at any time.</li>
+          <li><strong>Non-discrimination:</strong> we will not discriminate against you for exercising your privacy rights.</li>
+        </ul>
+        <p>Because Jinn is local-first, much of your data is on your Mac and can be accessed, corrected, or deleted directly in the app. For information we hold — primarily support email and website logs — contact us at <a href="mailto:jindeq52@gmail.com">jindeq52@gmail.com</a>. We may ask you to verify your identity before fulfilling a request. We will respond within the time required by applicable law. You may also lodge a complaint with your local data protection authority.</p>
+        <p><strong>California residents:</strong> we do not sell or share your personal information for cross-context behavioral advertising. You may have rights to know, delete, correct, and opt out of certain processing under the CCPA/CPRA. Contact us to exercise them.</p>
 
-        <h2 id="contact">10. Contact</h2>
-        <p>Questions about this policy or Jinn's handling of Google user data? Contact the developer at <a href="mailto:jindeq52@gmail.com">jindeq52@gmail.com</a>.</p>
+        <h2 id="cookies">12. Cookies and similar technologies</h2>
+        <p>The Jinn website does not use advertising cookies, third-party analytics, or tracking pixels. It stores your language preference in your browser's local storage so the site can remember your choice. Our hosting providers may process standard request logs and may use strictly necessary security mechanisms to deliver the site. You can clear local storage in your browser settings. The Jinn desktop app stores its data locally as described in this policy; browser identities and sessions you create in Jinn are also stored locally.</p>
+
+        <h2 id="transfers">13. International transfers</h2>
+        <p>The developer does not operate a server that stores your Google user data, and Jinn's working data is stored on your Mac. When you use Google, an AI model provider, an MCP server, or another extension, your data may be processed in countries other than your own under that provider's terms and privacy policy. Website hosting providers may process server logs in various locations. Where required, we rely on appropriate safeguards for any transfer we control.</p>
+
+        <h2 id="children">14. Children's privacy</h2>
+        <p>Jinn is not directed to children under 13, and we do not knowingly collect personal information from children. If you believe a child has provided personal information to Jinn or to us, contact us so we can address it.</p>
+
+        <h2 id="changes">15. Changes to this policy</h2>
+        <p>We may update this policy to reflect changes to Jinn, our practices, or legal requirements. The updated policy will be posted on this page with a new effective date. If a change materially affects how Jinn handles Google user data, we will provide notice in the app or on this page before the change takes effect. Continued use of Jinn after the effective date means you accept the updated policy.</p>
+
+        <h2 id="contact">16. Contact</h2>
+        <p>Questions, requests, or concerns about this policy or Jinn's handling of personal information? Contact the developer at <a href="mailto:jindeq52@gmail.com">jindeq52@gmail.com</a>.</p>
 
         <div class="legal-footer-links">
           <a href="./">Back to Jinn</a>
