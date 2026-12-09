@@ -1,6 +1,10 @@
-# Jinn — GitHub Pages site
+# Jinn — site
 
-This repository's `gh-pages` branch is the published site:
+Primary site (custom domain, Vercel):
+
+**https://jinn.jindequan.top/**
+
+Mirror (GitHub Pages, `gh-pages` branch):
 
 **https://jindequan.github.io/Jinn-releases/**
 
@@ -17,7 +21,7 @@ This repository's `gh-pages` branch is the published site:
 | `assets/owl.webp` | Jinn mark |
 | `assets/og-card.png` | Social preview image |
 | `robots.txt`, `sitemap.xml` | Search indexing |
-| `.nojekyll` | Serve files as-is; do not let Jekyll process the branch |
+| `.nojekyll` | Serve files as-is on GitHub Pages; do not let Jekyll process the branch |
 
 ## Replacing screenshots
 
@@ -28,14 +32,7 @@ Overwrite these files with current app captures, keeping the same names and aspe
 - `assets/screenshots/goals.png` — goals & rhythms card
 - `assets/screenshots/partners.png` — partners card
 
-After replacing them, run the site check and publish:
-
-```sh
-node scripts/check-site.mjs
-git add -A
-git commit -m "site: refresh screenshots"
-git push origin gh-pages
-```
+After replacing them, run the site check and publish both deployments (below).
 
 ## Local preview
 
@@ -44,7 +41,28 @@ python3 -m http.server 8080
 # open http://localhost:8080/
 ```
 
-## Publishing
+## Deployments
+
+### Primary: Vercel (`jinn.jindequan.top`)
+
+The primary site is a static Vercel project named `jinn-site` under the `jindequans-projects` team. There is no build step; Vercel serves these files directly.
+
+```sh
+node scripts/check-site.mjs
+# deploy the current directory to the linked project
+vercel --prod --yes --archive=tgz --scope jindequans-projects
+```
+
+The Vercel project is linked from the local deployment directory (`/Users/devin/code/jinn-site-deploy` on this machine). Keep that directory in sync with this repository before deploying.
+
+DNS for the subdomain (Aliyun / `dns1.hichina.com`):
+
+- Type: `CNAME`
+- Host: `jinn`
+- Value: `99022dafcddc8dcb.vercel-dns-017.com`
+- Or, if CNAME is not available: `A` → `76.76.21.21`
+
+### Mirror: GitHub Pages (`gh-pages`)
 
 There is no build step. The `gh-pages` branch is served directly by GitHub Pages. Commit and push the branch:
 
@@ -58,24 +76,30 @@ GitHub Pages usually rebuilds within one to two minutes. Because deployment is a
 
 ## Google Search Console verification
 
-1. In Search Console, add a **URL-prefix** property: `https://jindequan.github.io/Jinn-releases/`.
-2. Choose **HTML file** verification.
-3. Put the downloaded file (for example `google1a2b3c4d5e6f7g8h.html`) in this directory, next to `index.html`.
-4. Commit and push to `gh-pages`.
-5. Open `https://jindequan.github.io/Jinn-releases/google1a2b3c4d5e6f7g8h.html` and confirm it returns the file contents.
-6. Click **Verify** in Search Console.
+The verification file is `google3724b76a74796241.html` at the repository root. It is served by both deployments:
 
-Do not rename, move, or delete the verification file afterwards. `scripts/check-site.mjs` lists any `google*.html` files it finds, and `deploy.sh` only adds files (`git add -A`), so verification files are never removed by the deploy path.
+- `https://jinn.jindequan.top/google3724b76a74796241.html`
+- `https://jindequan.github.io/Jinn-releases/google3724b76a74796241.html`
+
+In Search Console:
+
+1. Add a **URL-prefix** property for the primary site: `https://jinn.jindequan.top/`.
+2. Choose **HTML file** verification and use the existing file above. No upload is needed; just verify.
+3. Keep the GitHub Pages URL-prefix property `https://jindequan.github.io/Jinn-releases/` verified as a mirror if desired.
+
+Do not rename, move, or delete the verification file. `scripts/check-site.mjs` lists any `google*.html` files it finds, and `deploy.sh` only adds files (`git add -A`), so verification files are never removed by the deploy path.
+
+If Google OAuth insists on a root-domain (`jindequan.top`) Authorized domain, verify the domain property in Search Console under the Google account that owns it, then add the OAuth Google account as an **Owner** under Settings → Users and permissions. Domains do not need to be transferred between accounts.
 
 ## Google OAuth consent screen URLs
 
 Use these exact pages when completing OAuth verification:
 
-- **Application home page:** `https://jindequan.github.io/Jinn-releases/`
-- **Privacy policy:** `https://jindequan.github.io/Jinn-releases/privacy.html`
-- **Terms of service:** `https://jindequan.github.io/Jinn-releases/terms.html`
+- **Application home page:** `https://jinn.jindequan.top/`
+- **Privacy policy:** `https://jinn.jindequan.top/privacy.html`
+- **Terms of service:** `https://jinn.jindequan.top/terms.html`
 
-For the desktop app's loopback OAuth flow, an authorized domain is normally not required. If Google asks for one, note that `github.io` is shared hosting rather than a domain you own; a custom domain may be required in that case.
+For the desktop app's loopback OAuth flow, an authorized domain is normally not required. If Google asks for one, use `jindequan.top` (not the `jinn.` subdomain) and make sure the OAuth account has Search Console ownership as described above.
 
 ## Compliance checks
 
