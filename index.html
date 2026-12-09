@@ -4,30 +4,42 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="dark" />
-  <meta name="theme-color" content="#121818" />
-  <meta name="description" content="Jinn is a desktop AI workspace for conversations, tasks, tools and agents. See the interface and available beta builds." />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Jinn — AI desktop workspace" />
-  <meta property="og:description" content="A desktop workspace for AI agents, tools and ongoing work." />
-  <title>Jinn — AI desktop workspace</title>
+  <meta name="theme-color" content="#08090a" />
+  <title>Jinn — Local-first Desktop AI Workspace for macOS</title>
+  <meta name="description" content="Jinn is a local-first desktop AI workspace for macOS. Bring conversations, tasks, tools, and email into one place — with your data and credentials stored on your Mac." />
   <link rel="canonical" href="https://jindequan.github.io/Jinn-releases/" />
-  <link rel="icon" type="image/webp" href="./assets/owl.webp" />
-  <link rel="apple-touch-icon" href="./assets/owl.webp" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Jinn" />
+  <meta property="og:title" content="Jinn — Local-first Desktop AI Workspace for macOS" />
+  <meta property="og:description" content="A desktop AI workspace for conversations, tasks, tools, and email. Local-first by design." />
+  <meta property="og:url" content="https://jindequan.github.io/Jinn-releases/" />
+  <meta property="og:image" content="https://jindequan.github.io/Jinn-releases/assets/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Jinn — Local-first Desktop AI Workspace for macOS" />
+  <meta name="twitter:description" content="A desktop AI workspace for conversations, tasks, tools, and email. Local-first by design." />
+  <meta name="twitter:image" content="https://jindequan.github.io/Jinn-releases/assets/og-card.png" />
+  <link rel="icon" type="image/png" href="./assets/favicon.png" />
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="./styles.css" />
   <script src="./site.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main" data-en="Skip to content" data-zh="跳到正文">Skip to content</a>
+
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="./" aria-label="Jinn home">
-        <img src="./assets/owl.webp" width="42" height="42" alt="" />
+        <img src="./assets/owl.webp" width="32" height="32" alt="" />
         <strong>Jinn</strong>
       </a>
       <nav class="site-nav" aria-label="Main navigation">
-        <a href="#approach" data-en="About" data-zh="介绍">About</a>
-        <a href="#experience" data-en="Screenshots" data-zh="界面">Screenshots</a>
-        <a href="#download" data-en="Downloads" data-zh="下载">Downloads</a>
+        <a href="#why" data-en="Why Jinn" data-zh="为什么是 Jinn">Why Jinn</a>
+        <a href="#control" data-en="Privacy &amp; control" data-zh="隐私与控制">Privacy &amp; control</a>
+        <a href="#screenshots" data-en="Screenshots" data-zh="界面">Screenshots</a>
+        <a href="#download" data-en="Download" data-zh="下载">Download</a>
       </nav>
       <div class="header-actions">
         <button id="lang-toggle" class="language-toggle" type="button" aria-label="切换至中文">中文</button>
@@ -39,65 +51,193 @@
   <main id="main">
     <section class="hero shell" aria-labelledby="hero-title">
       <div class="hero-content">
-        <p class="eyebrow" data-en="DESKTOP APP / BETA" data-zh="桌面应用 / 测试版">DESKTOP APP / BETA</p>
-        <h1 id="hero-title" data-en="A workspace for AI agents." data-zh="让 AI 参与工作。">A workspace for AI agents.</h1>
-        <p class="hero-description" data-en="Jinn brings conversations, tasks, tools and agents into one desktop app. Give it a goal, follow the work, and pick up where you left off." data-zh="Jinn 是一款桌面 AI 工作台。把对话、任务、工具和 Agent 放在一起。交代目标，查看进展，需要时随时接手。">Jinn brings conversations, tasks, tools and agents into one desktop app. Give it a goal, follow the work, and pick up where you left off.</p>
+        <p class="eyebrow" data-en="Jinn · Desktop AI workspace for macOS" data-zh="Jinn · macOS 桌面 AI 工作台">Jinn · Desktop AI workspace for macOS</p>
+        <h1 id="hero-title" data-en="Local-first AI work, on your Mac." data-zh="本地优先的 AI 工作台，在你的 Mac 上。">Local-first AI work, on your Mac.</h1>
+        <p class="hero-lead" data-en="Jinn is a local-first desktop AI workspace for macOS. Bring conversations, tasks, tools, and email into one place — and let an agent do the work while you stay in control." data-zh="Jinn 是一款本地优先的 macOS 桌面 AI 工作台。把对话、任务、工具和邮件放在一起，让 Agent 推进工作，而控制权始终在你手里。">Jinn is a local-first desktop AI workspace for macOS. Bring conversations, tasks, tools, and email into one place — and let an agent do the work while you stay in control.</p>
         <div class="hero-actions">
-          <a class="primary-button" href="#experience" data-en="See the interface" data-zh="查看界面">See the interface</a>
-          <a class="secondary-button" href="#download" data-en="Available builds" data-zh="查看安装包">Available builds</a>
+          <a class="button-primary" href="https://github.com/Jindequan/Jinn-releases/releases/latest" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 19h16"/></svg>
+            <span data-en="Download for macOS" data-zh="下载 macOS 版">Download for macOS</span>
+          </a>
+          <a class="button-secondary" href="#screenshots">
+            <span data-en="See the interface" data-zh="查看界面">See the interface</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+          </a>
         </div>
-        <p class="availability" data-en="macOS Apple Silicon · Beta in development" data-zh="macOS Apple Silicon · Beta 持续开发中">macOS Apple Silicon · Beta in development</p>
+        <p class="hero-meta">
+          <span data-en="macOS · Apple Silicon" data-zh="macOS · Apple Silicon">macOS · Apple Silicon</span>
+          <span data-en="Beta software" data-zh="Beta 软件">Beta software</span>
+          <span data-en="Data stays on your Mac" data-zh="数据保存在你的 Mac 上">Data stays on your Mac</span>
+        </p>
       </div>
-      <figure class="hero-image">
-        <img src="./assets/jinn-conversation.webp" width="1280" height="900" fetchpriority="high" alt="Jinn desktop app conversation page captured in a test build" data-alt-en="Jinn desktop app conversation page captured in a test build" data-alt-zh="Jinn 桌面应用测试构建中的对话界面" />
-      </figure>
+
+      <div class="hero-visual">
+        <div class="window">
+          <div class="window-bar" aria-hidden="true">
+            <span class="window-dot"></span>
+            <span class="window-dot"></span>
+            <span class="window-dot"></span>
+            <span class="window-title">Jinn</span>
+          </div>
+          <img src="./assets/screenshots/conversation.png" width="1600" height="1000" fetchpriority="high" decoding="async" alt="Jinn desktop workspace showing a conversation and its task outline" data-alt-en="Jinn desktop workspace showing a conversation and its task outline" data-alt-zh="Jinn 桌面工作台中的对话与任务提纲界面" />
+        </div>
+        <span class="hero-chip" data-en="Local-first · encrypted credentials" data-zh="本地优先 · 凭据加密保存">Local-first · encrypted credentials</span>
+      </div>
     </section>
 
-    <section class="about shell" id="approach" aria-labelledby="approach-title">
-      <div class="section-heading">
-        <span class="section-label" data-en="ABOUT JINN" data-zh="关于 Jinn">ABOUT JINN</span>
-        <h2 id="approach-title" data-en="One place for the work." data-zh="工作集中在一个地方。">One place for the work.</h2>
-        <p data-en="Jinn is designed to give AI agents access to the tools they need, without hiding the work from you." data-zh="Jinn 为 Agent 提供可调用的工具与能力，也让你看得见任务执行的过程。">Jinn is designed to give AI agents access to the tools they need, without hiding the work from you.</p>
+    <section class="section shell" id="why" aria-labelledby="why-title">
+      <div class="section-head">
+        <span class="section-label" data-en="Why Jinn" data-zh="为什么是 Jinn">Why Jinn</span>
+        <h2 id="why-title" data-en="Built for work that stays yours." data-zh="为属于你的工作而设计。">Built for work that stays yours.</h2>
+        <p class="section-lead" data-en="Jinn keeps the work, the context, and the credentials on your Mac — and keeps you in the loop at every step." data-zh="工作内容、上下文与凭据都留在你的 Mac 上，每一步你都看得见、接得住。">Jinn keeps the work, the context, and the credentials on your Mac — and keeps you in the loop at every step.</p>
       </div>
-      <div class="capabilities">
-        <article><h3 data-en="Work with tasks" data-zh="从任务开始">Work with tasks</h3><p data-en="Keep conversations, tasks and execution records together." data-zh="对话、任务和执行记录放在一起。">Keep conversations, tasks and execution records together.</p></article>
-        <article><h3 data-en="Use the right tools" data-zh="按需使用能力">Use the right tools</h3><p data-en="Combine tools, skills and agents for different kinds of work." data-zh="根据实际需求组合工具、Skill 和 Agent。">Combine tools, skills and agents for different kinds of work.</p></article>
-        <article><h3 data-en="Stay informed" data-zh="随时查看进展">Stay informed</h3><p data-en="See what has run, what needs attention and what comes next." data-zh="了解任务执行到哪里，遇到什么问题，下一步做什么。">See what has run, what needs attention and what comes next.</p></article>
+      <div class="capability-grid">
+        <article class="capability">
+          <span class="capability-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8"/><path d="M12 16v4"/></svg></span>
+          <h3 data-en="Local-first by design" data-zh="本地优先">Local-first by design</h3>
+          <p data-en="Conversations, files, memory, and app data live on your Mac. There is no Jinn cloud account and no developer server holding your work." data-zh="对话、文件、记忆和应用数据都保存在你的 Mac 上。不需要 Jinn 云端账号，也没有开发者服务器保存你的工作。">Conversations, files, memory, and app data live on your Mac. There is no Jinn cloud account and no developer server holding your work.</p>
+        </article>
+        <article class="capability">
+          <span class="capability-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H5l-2.5 2v-6.5A8.5 8.5 0 0 1 11 3h1.5A8.5 8.5 0 0 1 21 11.5V12Z"/><path d="M8 10h8"/><path d="M8 14h5"/></svg></span>
+          <h3 data-en="From conversation to done" data-zh="从对话到完成">From conversation to done</h3>
+          <p data-en="Ask a question, shape a plan, then turn it into tasks an agent can run. Follow the work, pause it, or take over at any point." data-zh="提出问题、理清计划，再把它变成 Agent 可以执行的任务。随时查看进展、暂停或接手。">Ask a question, shape a plan, then turn it into tasks an agent can run. Follow the work, pause it, or take over at any point.</p>
+        </article>
+        <article class="capability">
+          <span class="capability-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4.5 4.5 0 0 0-5.9 5.9L3 18v3h3l5.8-5.8a4.5 4.5 0 0 0 5.9-5.9l-2.6 2.6-2.9-.7-.7-2.9 2.2-2Z"/></svg></span>
+          <h3 data-en="Tools and extensions" data-zh="工具与扩展">Tools and extensions</h3>
+          <p data-en="Run standard Pi packages and MCP servers. Add browser automation, search, memory, or your own tools without rebuilding the app." data-zh="运行标准 Pi 包与 MCP 服务。按需加入浏览器自动化、搜索、记忆或你自己的工具，不必重新构建应用。">Run standard Pi packages and MCP servers. Add browser automation, search, memory, or your own tools without rebuilding the app.</p>
+        </article>
+        <article class="capability">
+          <span class="capability-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+          <h3 data-en="Gmail workflows, on your terms" data-zh="按你的方式处理 Gmail">Gmail workflows, on your terms</h3>
+          <p data-en="Connect Gmail to search and summarize mail, prepare drafts, and send replies — with your approval before anything leaves your account." data-zh="连接 Gmail 后，可以检索和总结邮件、准备草稿、发送回复——任何邮件发出前都需要你确认。">Connect Gmail to search and summarize mail, prepare drafts, and send replies — with your approval before anything leaves your account.</p>
+        </article>
+        <article class="capability">
+          <span class="capability-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 3v3"/><path d="M12 18v3"/><path d="M3 12h3"/><path d="M18 12h3"/></svg></span>
+          <h3 data-en="Goals that keep moving" data-zh="持续推进的目标">Goals that keep moving</h3>
+          <p data-en="Set a goal and a rhythm. Jinn checks in, runs the next step, and reports back with what changed." data-zh="设定目标和节奏。Jinn 会按时检查、执行下一步，并回报发生了什么变化。">Set a goal and a rhythm. Jinn checks in, runs the next step, and reports back with what changed.</p>
+        </article>
+        <article class="capability">
+          <span class="capability-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><path d="M4 10h16"/><path d="M9 10v9"/></svg></span>
+          <h3 data-en="One inbox for what needs you" data-zh="一个收件箱，集中处理">One inbox for what needs you</h3>
+          <p data-en="Approvals, unread updates, and work waiting for a decision arrive in one place, with the context attached." data-zh="审批、未读更新和等待决定的工作集中在一处，上下文一并带上。">Approvals, unread updates, and work waiting for a decision arrive in one place, with the context attached.</p>
+        </article>
       </div>
     </section>
 
-    <section class="experience shell" id="experience" aria-labelledby="experience-title">
-      <div class="section-heading">
-        <span class="section-label" data-en="THE APP" data-zh="产品界面">THE APP</span>
-        <h2 id="experience-title" data-en="Inside Jinn" data-zh="Jinn 的界面">Inside Jinn</h2>
-        <p data-en="Screenshots from actual development builds. Some content is test data; the beta interface is still changing." data-zh="真实开发版本截图，部分内容为测试数据。Beta 期间界面仍在调整。">Screenshots from actual development builds. Some content is test data; the beta interface is still changing.</p>
+    <section class="section-tight shell" id="control" aria-labelledby="control-title">
+      <div class="control-panel">
+        <span class="section-label" data-en="Privacy &amp; control" data-zh="隐私与控制">Privacy &amp; control</span>
+        <h2 id="control-title" data-en="Your data stays yours." data-zh="你的数据属于你。">Your data stays yours.</h2>
+        <p class="section-lead" data-en="Jinn is built so the sensitive parts never leave your Mac unless you choose to send them." data-zh="Jinn 的设计让敏感数据留在你的 Mac 上，除非你主动选择发送。">Jinn is built so the sensitive parts never leave your Mac unless you choose to send them.</p>
+        <div class="control-grid">
+          <div class="control-item">
+            <h3 data-en="Stored locally" data-zh="本地存储">Stored locally</h3>
+            <p data-en="Conversations and mail copies are kept in local app storage, not on a Jinn server." data-zh="对话与邮件副本保存在本地应用存储中，不在 Jinn 服务器上。">Conversations and mail copies are kept in local app storage, not on a Jinn server.</p>
+          </div>
+          <div class="control-item">
+            <h3 data-en="Secrets in the macOS Keychain" data-zh="密钥交给 macOS 钥匙串">Secrets in the macOS Keychain</h3>
+            <p data-en="OAuth tokens and API keys are encrypted in a Keychain-backed vault, never in plain-text config files." data-zh="OAuth 令牌与 API Key 加密保存在钥匙串支撑的保险库中，不会以明文写入配置。">OAuth tokens and API keys are encrypted in a Keychain-backed vault, never in plain-text config files.</p>
+          </div>
+          <div class="control-item">
+            <h3 data-en="Approval before irreversible actions" data-zh="不可逆操作先审批">Approval before irreversible actions</h3>
+            <p data-en="Sending email, submitting forms, publishing, and paying require your explicit approval." data-zh="发送邮件、提交表单、发布内容和付款，都需要你明确批准。">Sending email, submitting forms, publishing, and paying require your explicit approval.</p>
+          </div>
+        </div>
+        <a class="text-link" href="./privacy.html">
+          <span data-en="Read the Privacy Policy" data-zh="阅读隐私政策">Read the Privacy Policy</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+        </a>
       </div>
-      <div class="screenshots">
-        <figure>
-          <img src="./assets/jinn-agents.webp" width="1280" height="720" alt="Agent partners and roles in Jinn" data-alt-en="Agent partners and roles in Jinn" data-alt-zh="Jinn 工作伙伴与 Agent 角色页面" loading="lazy" />
-          <figcaption data-en="Agents and roles" data-zh="Agent 与工作伙伴">Agents and roles</figcaption>
+    </section>
+
+    <section class="section shell" id="screenshots" aria-labelledby="screenshots-title">
+      <div class="section-head">
+        <span class="section-label" data-en="Inside Jinn" data-zh="产品界面">Inside Jinn</span>
+        <h2 id="screenshots-title" data-en="A calm surface for serious work." data-zh="让认真工作安静发生。">A calm surface for serious work.</h2>
+        <p class="section-lead" data-en="A desktop-native interface for conversations, tasks, and the details that need your attention." data-zh="为对话、任务和需要你留意的细节而设计的桌面原生界面。">A desktop-native interface for conversations, tasks, and the details that need your attention.</p>
+      </div>
+      <div class="screenshot-grid">
+        <figure class="shot">
+          <img src="./assets/screenshots/conversation.png" width="1600" height="1000" decoding="async" alt="Conversation view in the Jinn desktop app" data-alt-en="Conversation view in the Jinn desktop app" data-alt-zh="Jinn 桌面应用中的对话界面" />
+          <figcaption><strong data-en="Conversation" data-zh="对话">Conversation</strong><span data-en="From question to completed task." data-zh="从问题到完成的任务。">From question to completed task.</span></figcaption>
         </figure>
-        <figure>
-          <img src="./assets/jinn-plan.webp" width="1280" height="720" alt="Task plan in Jinn desktop app" data-alt-en="Task plan in Jinn desktop app" data-alt-zh="Jinn 桌面应用任务计划页面" loading="lazy" />
-          <figcaption data-en="Tasks and plans" data-zh="任务与计划">Tasks and plans</figcaption>
+        <figure class="shot">
+          <img src="./assets/screenshots/inbox.png" width="1600" height="1000" decoding="async" alt="Unified inbox in the Jinn desktop app" data-alt-en="Unified inbox in the Jinn desktop app" data-alt-zh="Jinn 桌面应用中的统一收件箱" />
+          <figcaption><strong data-en="Inbox" data-zh="收件箱">Inbox</strong><span data-en="What needs you, in one place." data-zh="需要你处理的事，集中在一处。">What needs you, in one place.</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="./assets/screenshots/goals.png" width="1600" height="1000" decoding="async" alt="Goals and rhythms in the Jinn desktop app" data-alt-en="Goals and rhythms in the Jinn desktop app" data-alt-zh="Jinn 桌面应用中的目标与节奏界面" />
+          <figcaption><strong data-en="Goals &amp; rhythms" data-zh="目标与节奏">Goals &amp; rhythms</strong><span data-en="Long-running work that keeps moving." data-zh="持续推进的长期工作。">Long-running work that keeps moving.</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="./assets/screenshots/partners.png" width="1600" height="1000" decoding="async" alt="Partners and roles in the Jinn desktop app" data-alt-en="Partners and roles in the Jinn desktop app" data-alt-zh="Jinn 桌面应用中的伙伴与角色界面" />
+          <figcaption><strong data-en="Partners" data-zh="工作伙伴">Partners</strong><span data-en="Agents and roles, ready when you need them." data-zh="需要时随时调用的 Agent 与角色。">Agents and roles, ready when you need them.</span></figcaption>
         </figure>
       </div>
     </section>
 
-    <section class="download shell" id="download" aria-labelledby="download-title">
-      <div class="download-copy">
-        <span class="section-label" data-en="BETA DOWNLOADS" data-zh="Beta 下载">BETA DOWNLOADS</span>
-        <h2 id="download-title" data-en="Download Jinn" data-zh="下载 Jinn">Download Jinn</h2>
-        <p data-en="Installers and release notes are available on GitHub. The earlier v0.1.0 builds are archived there; a newer beta is not yet published." data-zh="安装包和版本说明放在 GitHub Releases。当前公开的是早期 v0.1.0 版本，新 Beta 安装包尚未发布。">Installers and release notes are available on GitHub. The earlier v0.1.0 builds are archived there; a newer beta is not yet published.</p>
-        <a class="primary-button" href="https://github.com/Jindequan/Jinn-releases/releases" target="_blank" rel="noopener noreferrer" data-en="View releases" data-zh="查看版本与下载">View releases</a>
+    <section class="section shell" id="download" aria-labelledby="download-title">
+      <div class="download-panel">
+        <div>
+          <span class="section-label" data-en="Download" data-zh="下载">Download</span>
+          <h2 id="download-title" data-en="Jinn for macOS." data-zh="Jinn，为 macOS 而来。">Jinn for macOS.</h2>
+          <p data-en="The latest beta is published on GitHub Releases. Download the Apple Silicon build, open the disk image, and drag Jinn to Applications." data-zh="最新 Beta 版本发布在 GitHub Releases。下载 Apple Silicon 安装包，打开磁盘映像，把 Jinn 拖进「应用程序」即可。">The latest beta is published on GitHub Releases. Download the Apple Silicon build, open the disk image, and drag Jinn to Applications.</p>
+          <div class="download-actions">
+            <a class="button-primary" href="https://github.com/Jindequan/Jinn-releases/releases/latest" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 19h16"/></svg>
+              <span data-en="Download latest release" data-zh="下载最新版本">Download latest release</span>
+            </a>
+            <a class="button-secondary" href="https://github.com/Jindequan/Jinn-releases/releases" target="_blank" rel="noopener noreferrer" data-en="Release notes" data-zh="版本说明">Release notes</a>
+          </div>
+          <p class="download-note" data-en="macOS · Apple Silicon · Beta software. Gmail features require a Google account and your permission." data-zh="macOS · Apple Silicon · Beta 软件。Gmail 功能需要 Google 账号授权。">macOS · Apple Silicon · Beta software. Gmail features require a Google account and your permission.</p>
+        </div>
+        <ul class="fact-list" aria-label="Product facts">
+          <li class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span data-en="Runs natively on Apple Silicon" data-zh="Apple Silicon 原生运行">Runs natively on Apple Silicon</span></li>
+          <li class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span data-en="Local storage for work and credentials" data-zh="工作数据与凭据本地保存">Local storage for work and credentials</span></li>
+          <li class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span data-en="Approval before email is sent" data-zh="邮件发出前需要审批">Approval before email is sent</span></li>
+        </ul>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer shell">
-    <a class="footer-brand" href="./"><img src="./assets/owl.webp" width="27" height="27" alt="" />Jinn</a>
-    <span data-en="Desktop AI workspace, in development." data-zh="持续开发中的桌面 AI 工作台。">Desktop AI workspace, in development.</span>
-    <a href="https://jinnstudio.app/" target="_blank" rel="noopener noreferrer">Jinn Studio</a>
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-grid">
+        <div class="footer-brand-block">
+          <a class="footer-brand" href="./"><img src="./assets/owl.webp" width="30" height="30" alt="" />Jinn</a>
+          <p class="footer-tagline" data-en="A local-first desktop AI workspace for macOS. Your work, your data, your Mac." data-zh="本地优先的 macOS 桌面 AI 工作台。你的工作，你的数据，你的 Mac。">A local-first desktop AI workspace for macOS. Your work, your data, your Mac.</p>
+        </div>
+        <div class="footer-col">
+          <h4 data-en="Product" data-zh="产品">Product</h4>
+          <a href="#why" data-en="Why Jinn" data-zh="为什么是 Jinn">Why Jinn</a>
+          <a href="#control" data-en="Privacy &amp; control" data-zh="隐私与控制">Privacy &amp; control</a>
+          <a href="#screenshots" data-en="Screenshots" data-zh="界面">Screenshots</a>
+          <a href="#download" data-en="Download" data-zh="下载">Download</a>
+        </div>
+        <div class="footer-col">
+          <h4 data-en="Legal" data-zh="法律">Legal</h4>
+          <a href="./privacy.html" data-en="Privacy Policy" data-zh="隐私政策">Privacy Policy</a>
+          <a href="./terms.html" data-en="Terms of Service" data-zh="服务条款">Terms of Service</a>
+          <a href="./privacy.html#limited-use" data-en="Google API Limited Use" data-zh="Google API 有限使用">Google API Limited Use</a>
+        </div>
+        <div class="footer-col">
+          <h4 data-en="More" data-zh="更多">More</h4>
+          <a href="https://github.com/Jindequan/Jinn-releases" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://github.com/Jindequan/Jinn-releases/releases" target="_blank" rel="noopener noreferrer" data-en="Releases" data-zh="版本发布">Releases</a>
+          <a href="mailto:jindeq52@gmail.com" data-en="Contact" data-zh="联系我们">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Jinn. jindeq52@gmail.com</span>
+        <nav class="footer-legal" aria-label="Legal">
+          <a href="./privacy.html" data-en="Privacy Policy" data-zh="隐私政策">Privacy Policy</a>
+          <a href="./terms.html" data-en="Terms of Service" data-zh="服务条款">Terms of Service</a>
+          <a href="mailto:jindeq52@gmail.com" data-en="Contact" data-zh="联系我们">Contact</a>
+        </nav>
+      </div>
+      <p class="footer-note">Jinn is an independent desktop application and is not affiliated with Google LLC. Gmail is a trademark of Google LLC. Jinn's use of Google user data is described in the <a href="./privacy.html#limited-use">Privacy Policy</a> and adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+    </div>
   </footer>
 </body>
 </html>

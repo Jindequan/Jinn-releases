@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jindequan.github.io/Jinn-releases/sitemap.xml
