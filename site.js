@@ -5,14 +5,14 @@
   const description = document.querySelector('meta[name="description"]');
   const copy = {
     en: {
-      title: "Jinn — Local-first Desktop AI Workspace for macOS",
+      title: "Jinn — Local-first Desktop AI Workspace",
       description:
-        "Jinn is a local-first desktop AI workspace for macOS. Bring conversations, tasks, tools, and email into one place — with your data and credentials stored on your Mac.",
+        "Jinn is a local-first desktop AI workspace. Bring conversations, tasks, tools, and email into one place — with your data and credentials stored on your device.",
     },
     zh: {
-      title: "Jinn — 本地优先的 macOS 桌面 AI 工作台",
+      title: "Jinn — 本地优先的桌面 AI 工作台",
       description:
-        "Jinn 是一款本地优先的 macOS 桌面 AI 工作台。把对话、任务、工具和邮件放在一起，工作数据与凭据保存在你的 Mac 上。",
+        "Jinn 是一款本地优先的桌面 AI 工作台。把对话、任务、工具和邮件放在一起，工作数据与凭据保存在你的设备上。",
     },
   };
 
